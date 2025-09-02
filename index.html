@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="showStudents">
+        <h1>Students</h1>
+            <div class="studentList">
+
+            </div>
+    </div>
+
+    <div class="addStudent">
+        <div class="buttons">
+            <button id="addForm" class="btn">ADD NEW USER</button>
+            <button id="upForm" class="btn">UPDATE USER</button>
+            <button id="delForm" class="btn">DELETE USER</button>
+        </div>
+        <div class="addform">
+            <form action="/" id="newUserForm">
+                <input type="text" placeholder="Enter address" id="address">
+                <input type="text" placeholder="Enter batch" id="batch">
+                <input type="text" placeholder="Enter cgpa" id="cgpa">
+                <input type="text" placeholder="Enter college" id="college">
+                <input type="text" placeholder="Enter ph. no." id="ph">
+                <input type="text" placeholder="Enter sapid" id="sap_add">
+                <input type="text" placeholder="Enter name" id="name">
+                <input type="text" placeholder="Enter year" id="year">
+                <button id="addSubmit" class="btn">ADD</button>
+            </form>
+        </div>
+        <div class="upform">
+            <form action="/" id="upUserForm">
+                <input type="text" placeholder="Enter sapid" id="upid">
+                <div class="choose">
+                    <label for="update">Choose  field to update:</label>
+                    <select name="update" id="upVal">
+                        <option value="address">address</option>
+                        <option value="batch">batch</option>
+                        <option value="cgpa">cgpa</option>
+                        <option value="college">college</option>
+                        <option value="phone">ph. no.</option>
+                        <option value="studentName">name</option>
+                        <option value="year">year</option>
+                    </select>
+                </div>
+                <input type="text" placeholder="Enter value" id="update-value">
+                <button id="upSubmit" class="btn">UPDATE</button>
+            </form>
+        </div>
+        <div class="delform">
+            <form action="/" id="delUserForm">
+                <input type="text" placeholder="Enter sapid" id="delid">
+                <button id="delSubmit" class="btn">DELETE</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="searchUser">
+        <input type="text" placeholder="Enter name of the student" id="searchid">
+        <button id="searchSubmit" class="btn">SEARCH</button>
+    </div>
+    <div class="display_studentList">
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
